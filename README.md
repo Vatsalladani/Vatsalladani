@@ -72,7 +72,7 @@ PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Vatsalladani&theme=github-dark&hide_border=true" />
+  <img src="https://github-readme-stats-card-eta.vercel.app/api/stats?username=Vatsalladani" alt="Vatsalladani GitHub Stats" />
 </p>
 
 
