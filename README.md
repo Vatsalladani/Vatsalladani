@@ -1,51 +1,44 @@
-<h1 align="center">
-  Hi 👋, I'm Vatsal Ladani
-</h1>
+<div align="center">
 
-<h3 align="center">
-  MSc IT Student • Aspiring Software Engineer
-</h3>
+# Hi, I'm Vatsal Ladani 👋
+
+### MSc IT Student · Aspiring Software Engineer
+
+Passionate about backend development, problem-solving, and building practical software solutions.
+Currently learning **Python**, **FastAPI**, **PostgreSQL**, **SQL**, and modern backend development.
+
+</div>
+
+<br>
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  Passionate about backend development, problem-solving, and building practical software solutions.
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <br>
-  Currently learning Python, FastAPI, PostgreSQL, SQL, and modern backend development.
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <br>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-## 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-
 <br>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing an **MSc in Information Technology**, with a strong focus on Software Engineering and Backend Development.
+- 🎓 Pursuing an **MSc in Information Technology**, with a strong focus on Software Engineering and Backend Development
+- 💻 Passionate about **Backend Development** and building reliable software solutions
+- 🌱 Expanding my skills in **Python, FastAPI, PostgreSQL, SQL, REST APIs, Git,** and **Data Structures & Algorithms**
+- 🚀 Building practical projects to strengthen software development and problem-solving skills
+- 🎯 Preparing for **Software Engineer**, **Backend Developer**, and **Python Developer** opportunities
+- 📍 Based in Ahmedabad, Gujarat, India
 
-- 💻 Passionate about **Backend Development** and building reliable software solutions.
-
-- 🌱 Expanding my skills in **Python, FastAPI, PostgreSQL, SQL, REST APIs, Git,** and **Data Structures & Algorithms**.
-
-- 🚀 Building practical projects to strengthen software development and problem-solving skills.
-
-- 🎯 Preparing for **Software Engineer**, **Backend Developer**, and **Python Developer** opportunities.
-
-- 📍 Ahmedabad, Gujarat, India
+<br>
 
 ## ⭐ Featured Projects
 
@@ -63,11 +56,42 @@ Developed a full-stack agriculture management platform supporting secure authent
 - 🖼️ Image Upload & Product Management
 
 **Tech Stack**
-
 PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
 
 [![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vatsalladani/AgroMeds)
 
+<br>
+
+## 🌐 Personal Portfolio
+
+### 💼 Vatsal Ladani — Personal Portfolio
+
+A responsive personal portfolio website showcasing my projects, technical skills, certifications, education, and resume.
+
+**Key Highlights**
+- 🎨 Responsive & modern design
+- 🌓 Dark / Light mode
+- 💻 Technical skills showcase
+- 🚀 Project & certification showcases
+- 📄 Resume preview & download
+- 🎓 Education & academic journey
+- 📬 Contact form
+- 🔗 GitHub & LinkedIn integration
+- ✨ Smooth animations
+- 📱 Mobile-friendly layout
+
+## 🛠️ Tech Stack
+
+HTML5 • CSS3 • JavaScript
+
+## 📚 Libraries & Tools
+
+Font Awesome • AOS • Swiper.js
+
+[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vatsalladani/Vatsalladani.github.io)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vatsalladani.me)
+
+<br>
 
 ## 📊 GitHub Stats
 
@@ -75,8 +99,15 @@ PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
   <img src="https://github-readme-stats-card-eta.vercel.app/api/stats?username=Vatsalladani" alt="Vatsalladani GitHub Stats" />
 </p>
 
+<br>
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: www.linkedin.com/in/vatsalladani
-- 📧 Email: <a href="mailto:vatsalladani.it@gmail.com">vatsalladani.it@gmail.com</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vatsalladani">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:vatsalladani.it@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
