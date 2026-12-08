@@ -96,7 +96,7 @@ Font Awesome • AOS • Swiper.js
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-card-eta.vercel.app/api/stats?username=Vatsalladani" alt="Vatsalladani GitHub Stats" />
+  <img src="https://github-readme-stats-card-eta.vercel.app/api/stats?username=Vatsalladani&v=2" alt="Vatsalladani GitHub Stats" />
 </p>
 
 <br>
